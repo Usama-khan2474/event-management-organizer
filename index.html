@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event Horizon - Event Management</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Header -->
+      <header>
+        <h1>Event Horizon</h1>
+        <p>Your Premier Event Management Partner</p>
+      </header>
+
+      <!-- Search Bar -->
+      <div class="search-section">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder=" Search events by name or date"
+          class="search-bar"
+        />
+      </div>
+
+      <!-- Events List Section -->
+      <section class="events-section">
+        <h2>Upcoming Events</h2>
+        <div id="eventsList" class="events-grid">
+          <!-- Events will be dynamically inserted here -->
+        </div>
+      </section>
+
+      <!-- Add Event Form -->
+      <section class="add-event-section">
+        <h2>Add New Event</h2>
+        <form id="eventForm" class="event-form">
+          <div class="form-group">
+            <label for="eventName">Event Name:</label>
+            <input type="text" id="eventName" name="eventName" required />
+          </div>
+
+          <div class="form-group">
+            <label for="eventDate">Event Date:</label>
+            <input type="date" id="eventDate" name="eventDate" required />
+          </div>
+
+          <div class="form-group">
+            <label for="eventDescription">Event Description:</label>
+            <textarea
+              id="eventDescription"
+              name="eventDescription"
+              rows="3"
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn-add">Add Event</button>
+        </form>
+        <div id="warningMessage" class="warning-message"></div>
+      </section>
+
+      <!-- Footer -->
+      <footer>
+        <p>&copy; 2026 usama noor - Event Horizon. All rights reserved.</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
